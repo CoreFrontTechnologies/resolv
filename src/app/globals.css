@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF7F2;
+    color: #1A1512;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #1A1512;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #F4E5DE;
+    color: #1A1512;
+  }
+}
+
+/* Architectural paper grid inspired by the Mailwright light theme */
+.bg-paper-grid {
+  background-color: #FAF7F2;
+  background-image:
+    linear-gradient(to right, rgba(26, 21, 18, 0.042) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 21, 18, 0.042) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.bg-paper-grid-subtle {
+  background-color: #F5F0E7;
+  background-image:
+    linear-gradient(to right, rgba(26, 21, 18, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 21, 18, 0.03) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Accessible focus ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #B5532A;
+  outline-offset: 2px;
+}
